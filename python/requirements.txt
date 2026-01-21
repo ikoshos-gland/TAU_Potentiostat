@@ -1,0 +1,14 @@
+# ESP32-S3 Potentiostat Python GUI Dependencies
+# Install with: pip install -r requirements.txt
+
+# Serial communication with ESP32
+pyserial>=3.5
+
+# Numerical computing
+numpy>=1.21.0
+
+# Plotting and visualization
+matplotlib>=3.5.0
+
+# GUI framework
+PyQt5>=5.15.0
